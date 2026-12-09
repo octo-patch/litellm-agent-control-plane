@@ -115,6 +115,7 @@ async fn wildcard_catalog_prefers_flash_without_removing_explicit_or_media_model
         ids,
         vec![
             "minimax/MiniMax-M3.1-Flash",
+            "minimax/MiniMax-M4",
             "minimax/MiniMax-M3",
             "minimax/speech-02-hd",
             "saved-legacy",
@@ -211,6 +212,7 @@ async fn assert_forwarded(
 async fn explicit_models_preserve_messages_history_media_and_effort() {
     for model in [
         "MiniMax-M3.1-Flash",
+        "MiniMax-M4",
         "MiniMax-M3",
         "MiniMax-M2.7",
         "custom-model",
@@ -253,6 +255,7 @@ async fn explicit_models_preserve_messages_history_media_and_effort() {
 async fn explicit_models_preserve_responses_history_media_and_effort() {
     for model in [
         "MiniMax-M3.1-Flash",
+        "MiniMax-M4",
         "MiniMax-M3",
         "MiniMax-M2.7",
         "custom-model",

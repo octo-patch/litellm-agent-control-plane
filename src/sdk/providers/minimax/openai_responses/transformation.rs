@@ -46,6 +46,7 @@ impl Transformation for MiniMaxTransformation {
     ) -> Vec<String> {
         let mut current = vec![
             "minimax/MiniMax-M3.1-Flash".to_owned(),
+            "minimax/MiniMax-M4".to_owned(),
             "minimax/MiniMax-M3".to_owned(),
         ];
         current.extend(models.into_iter().filter(|model| {
